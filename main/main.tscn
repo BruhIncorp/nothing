@@ -32,9 +32,9 @@ transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545
 shadow_enabled = true
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1640972697]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1243477, -0.25, 22.892029)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.78894, -0.25, 6.729065)
 use_collision = true
-size = Vector3(81.52961, 0.5, 129.91)
+size = Vector3(621.99084, 0.5, 615.97)
 material = SubResource("StandardMaterial3D_xwkvk")
 
 [node name="Player" parent="." unique_id=424750690 instance=ExtResource("2_pjrb6")]
@@ -42,32 +42,199 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.423394, 0, -0.7236465)
 
 [node name="Boxes" type="Node3D" parent="." unique_id=1669497996]
 
-[node name="Box" parent="Boxes" unique_id=1011280746 instance=ExtResource("3_xwkvk")]
+[node name="Pile" type="Node3D" parent="Boxes" unique_id=792758202]
+
+[node name="Box" parent="Boxes/Pile" unique_id=1011280746 instance=ExtResource("3_xwkvk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 6.0272093)
 
-[node name="Box2" parent="Boxes" unique_id=1946343649 instance=ExtResource("3_xwkvk")]
+[node name="Box2" parent="Boxes/Pile" unique_id=1946343649 instance=ExtResource("3_xwkvk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 7.3548126)
 
-[node name="Box3" parent="Boxes" unique_id=929668881 instance=ExtResource("3_xwkvk")]
+[node name="Box3" parent="Boxes/Pile" unique_id=929668881 instance=ExtResource("3_xwkvk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 8.678871)
 
-[node name="Box4" parent="Boxes" unique_id=1792482772 instance=ExtResource("3_xwkvk")]
+[node name="Box4" parent="Boxes/Pile" unique_id=1792482772 instance=ExtResource("3_xwkvk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 10.016418)
 
-[node name="Box5" parent="Boxes" unique_id=1378164962 instance=ExtResource("3_xwkvk")]
+[node name="Box5" parent="Boxes/Pile" unique_id=1378164962 instance=ExtResource("3_xwkvk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 11.309731)
 
-[node name="Box6" parent="Boxes" unique_id=1175988093 instance=ExtResource("3_xwkvk")]
+[node name="Box6" parent="Boxes/Pile" unique_id=1175988093 instance=ExtResource("3_xwkvk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 6.0272093)
 
-[node name="Box7" parent="Boxes" unique_id=1824198786 instance=ExtResource("3_xwkvk")]
+[node name="Box7" parent="Boxes/Pile" unique_id=1824198786 instance=ExtResource("3_xwkvk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 7.3548126)
 
-[node name="Box8" parent="Boxes" unique_id=2126798151 instance=ExtResource("3_xwkvk")]
+[node name="Box8" parent="Boxes/Pile" unique_id=2126798151 instance=ExtResource("3_xwkvk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 8.678871)
 
-[node name="Box9" parent="Boxes" unique_id=1003734394 instance=ExtResource("3_xwkvk")]
+[node name="Box9" parent="Boxes/Pile" unique_id=1003734394 instance=ExtResource("3_xwkvk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 10.016418)
 
-[node name="Box10" parent="Boxes" unique_id=408958175 instance=ExtResource("3_xwkvk")]
+[node name="Box10" parent="Boxes/Pile" unique_id=408958175 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 11.309731)
+
+[node name="Pile2" type="Node3D" parent="Boxes" unique_id=686320586]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -72.21931, 0, -45.99699)
+
+[node name="Box" parent="Boxes/Pile2" unique_id=1126655846 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 6.0272093)
+
+[node name="Box2" parent="Boxes/Pile2" unique_id=62139170 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 7.3548126)
+
+[node name="Box3" parent="Boxes/Pile2" unique_id=893680059 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 8.678871)
+
+[node name="Box4" parent="Boxes/Pile2" unique_id=1130831063 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 10.016418)
+
+[node name="Box5" parent="Boxes/Pile2" unique_id=1720973956 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 11.309731)
+
+[node name="Box6" parent="Boxes/Pile2" unique_id=1273433694 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 6.0272093)
+
+[node name="Box7" parent="Boxes/Pile2" unique_id=1269544834 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 7.3548126)
+
+[node name="Box8" parent="Boxes/Pile2" unique_id=984202708 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 8.678871)
+
+[node name="Box9" parent="Boxes/Pile2" unique_id=1026057014 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 10.016418)
+
+[node name="Box10" parent="Boxes/Pile2" unique_id=1511710854 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 11.309731)
+
+[node name="Pile3" type="Node3D" parent="Boxes" unique_id=617167348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.561943, 0, -45.99699)
+
+[node name="Box" parent="Boxes/Pile3" unique_id=3895513 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 6.0272093)
+
+[node name="Box2" parent="Boxes/Pile3" unique_id=105258541 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 7.3548126)
+
+[node name="Box3" parent="Boxes/Pile3" unique_id=1372538200 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 8.678871)
+
+[node name="Box4" parent="Boxes/Pile3" unique_id=1553269739 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 10.016418)
+
+[node name="Box5" parent="Boxes/Pile3" unique_id=457093386 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 11.309731)
+
+[node name="Box6" parent="Boxes/Pile3" unique_id=2088795129 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 6.0272093)
+
+[node name="Box7" parent="Boxes/Pile3" unique_id=1685441511 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 7.3548126)
+
+[node name="Box8" parent="Boxes/Pile3" unique_id=2060659213 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 8.678871)
+
+[node name="Box9" parent="Boxes/Pile3" unique_id=559902032 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 10.016418)
+
+[node name="Box10" parent="Boxes/Pile3" unique_id=1593530814 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 11.309731)
+
+[node name="Pile4" type="Node3D" parent="Boxes" unique_id=2093314222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.561943, 0, 58.00301)
+
+[node name="Box" parent="Boxes/Pile4" unique_id=603560053 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 6.0272093)
+
+[node name="Box2" parent="Boxes/Pile4" unique_id=1611238255 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 7.3548126)
+
+[node name="Box3" parent="Boxes/Pile4" unique_id=1401354622 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 8.678871)
+
+[node name="Box4" parent="Boxes/Pile4" unique_id=728028885 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 10.016418)
+
+[node name="Box5" parent="Boxes/Pile4" unique_id=411673505 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 11.309731)
+
+[node name="Box6" parent="Boxes/Pile4" unique_id=606305166 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 6.0272093)
+
+[node name="Box7" parent="Boxes/Pile4" unique_id=1082047623 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 7.3548126)
+
+[node name="Box8" parent="Boxes/Pile4" unique_id=1873968555 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 8.678871)
+
+[node name="Box9" parent="Boxes/Pile4" unique_id=440267629 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 10.016418)
+
+[node name="Box10" parent="Boxes/Pile4" unique_id=1162097694 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 11.309731)
+
+[node name="Pile5" type="Node3D" parent="Boxes" unique_id=1333521153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 152.68805, 0, -73.68109)
+
+[node name="Box" parent="Boxes/Pile5" unique_id=87413452 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 6.0272093)
+
+[node name="Box2" parent="Boxes/Pile5" unique_id=560272936 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 7.3548126)
+
+[node name="Box3" parent="Boxes/Pile5" unique_id=536143570 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 8.678871)
+
+[node name="Box4" parent="Boxes/Pile5" unique_id=1483905887 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 10.016418)
+
+[node name="Box5" parent="Boxes/Pile5" unique_id=714293087 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 11.309731)
+
+[node name="Box6" parent="Boxes/Pile5" unique_id=324324790 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 6.0272093)
+
+[node name="Box7" parent="Boxes/Pile5" unique_id=1459780021 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 7.3548126)
+
+[node name="Box8" parent="Boxes/Pile5" unique_id=1618371817 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 8.678871)
+
+[node name="Box9" parent="Boxes/Pile5" unique_id=1305097972 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 10.016418)
+
+[node name="Box10" parent="Boxes/Pile5" unique_id=1062437908 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 11.309731)
+
+[node name="Pile6" type="Node3D" parent="Boxes" unique_id=1662577573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.427765, 267.62094, 41.1503)
+
+[node name="Box" parent="Boxes/Pile6" unique_id=1214853351 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 6.0272093)
+
+[node name="Box2" parent="Boxes/Pile6" unique_id=933591770 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 7.3548126)
+
+[node name="Box3" parent="Boxes/Pile6" unique_id=1430757618 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 8.678871)
+
+[node name="Box4" parent="Boxes/Pile6" unique_id=743923002 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 10.016418)
+
+[node name="Box5" parent="Boxes/Pile6" unique_id=458489758 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 11.309731)
+
+[node name="Box6" parent="Boxes/Pile6" unique_id=1884453339 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 6.0272093)
+
+[node name="Box7" parent="Boxes/Pile6" unique_id=903816695 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 7.3548126)
+
+[node name="Box8" parent="Boxes/Pile6" unique_id=286515530 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 8.678871)
+
+[node name="Box9" parent="Boxes/Pile6" unique_id=1126409489 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 10.016418)
+
+[node name="Box10" parent="Boxes/Pile6" unique_id=1400818243 instance=ExtResource("3_xwkvk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 11.309731)

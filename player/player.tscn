@@ -33,6 +33,40 @@
 [ext_resource type="Texture2D" uid="uid://cwdv3byyw5qri" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_027.png" id="31_6wior"]
 [ext_resource type="Texture2D" uid="uid://dqtiu6oe3nu8e" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_028.png" id="32_p5tca"]
 [ext_resource type="Texture2D" uid="uid://mrs3vgr7mqst" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_029.png" id="33_jbx34"]
+[ext_resource type="Texture2D" uid="uid://b4yjum18g6xbx" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_000.png" id="34_35wys"]
+[ext_resource type="AudioStream" uid="uid://buf88xjecwfex" path="res://assets/music/deltarune-explosion.mp3" id="34_jd2rm"]
+[ext_resource type="Texture2D" uid="uid://bvgdakrpfaeen" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_001.png" id="35_pjwc4"]
+[ext_resource type="Texture2D" uid="uid://ceevxho7m1ua3" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_002.png" id="36_or4qq"]
+[ext_resource type="Texture2D" uid="uid://bdxsxdutwkj7j" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_003.png" id="37_hggc2"]
+[ext_resource type="Texture2D" uid="uid://c0wcp8skutp1d" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_004.png" id="38_b2j0d"]
+[ext_resource type="Texture2D" uid="uid://defyboth2rhgy" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_005.png" id="39_7l6ig"]
+[ext_resource type="Texture2D" uid="uid://b3wx1sd5ycc43" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_006.png" id="40_j3r50"]
+[ext_resource type="Texture2D" uid="uid://cy2jo2ywpt3o1" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_007.png" id="41_utr5e"]
+[ext_resource type="Texture2D" uid="uid://cjf2dqhovyvc3" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_008.png" id="42_kewli"]
+[ext_resource type="Texture2D" uid="uid://qakf66moheu1" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_009.png" id="43_do7qw"]
+[ext_resource type="Texture2D" uid="uid://cek28n04obxpk" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_010.png" id="44_2h6tc"]
+[ext_resource type="Texture2D" uid="uid://dw1ui5pw6kt47" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_011.png" id="45_8rogd"]
+[ext_resource type="Texture2D" uid="uid://ba1e2l2fxlxfg" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_012.png" id="46_48p26"]
+[ext_resource type="Texture2D" uid="uid://bp8fyuc3i5ug8" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_013.png" id="47_anp34"]
+[ext_resource type="Texture2D" uid="uid://dh5636dotemr4" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_014.png" id="48_jdjat"]
+[ext_resource type="Texture2D" uid="uid://dyw6sh5cgh0k1" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_015.png" id="49_j420s"]
+[ext_resource type="Texture2D" uid="uid://y5wjgklyg5bs" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_016.png" id="50_kcq4v"]
+[ext_resource type="Texture2D" uid="uid://du1kxmmlc250v" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_017.png" id="51_qavcc"]
+[ext_resource type="Texture2D" uid="uid://btnk2x0p5ekfs" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_018.png" id="52_bd26m"]
+[ext_resource type="Texture2D" uid="uid://by0da2wdaafue" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_019.png" id="53_lufic"]
+[ext_resource type="Texture2D" uid="uid://cmvxdn87sj2lx" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_020.png" id="54_nxclr"]
+[ext_resource type="Texture2D" uid="uid://b3unnaouodkvc" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_021.png" id="55_onxu2"]
+[ext_resource type="Texture2D" uid="uid://c7ujdsfk8m2tf" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_022.png" id="56_gci7n"]
+[ext_resource type="Texture2D" uid="uid://cljvk13xqdix4" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_023.png" id="57_tcwf7"]
+[ext_resource type="Texture2D" uid="uid://lci34ep8aftp" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_024.png" id="58_20bc7"]
+[ext_resource type="Texture2D" uid="uid://bbhx3ckgmhpjp" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_025.png" id="59_jfgxe"]
+[ext_resource type="Texture2D" uid="uid://oceuta6ithrb" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_026.png" id="60_yg0n1"]
+[ext_resource type="Texture2D" uid="uid://8krjexjoj1r6" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_027.png" id="61_qjt2w"]
+[ext_resource type="Texture2D" uid="uid://dja5pdpsl6fnk" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_028.png" id="62_2lfai"]
+[ext_resource type="Texture2D" uid="uid://1ecxiw3673iv" path="res://assets/vfx/VFX Free Pack/Effect_BigHit/30fps/Frames/Effect_BigHit_1/Effect_BigHit_1_029.png" id="63_j3o0i"]
+[ext_resource type="AudioStream" uid="uid://bfosfgc1xragx" path="res://assets/music/beam-rifle-fire.mp3" id="65_pjwc4"]
+[ext_resource type="Shader" uid="uid://bbd6lygheo28c" path="res://player/vignette.gdshader" id="66_hggc2"]
+[ext_resource type="Script" uid="uid://c5rdeou61clp4" path="res://player/color_rect.gd" id="67_b2j0d"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_kqu6x"]
 
@@ -138,6 +172,113 @@ animations = [{
 "speed": 15.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_35wys"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34_35wys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_pjwc4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_or4qq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_hggc2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_b2j0d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_7l6ig")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_j3r50")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_utr5e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_kewli")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_do7qw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_2h6tc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_8rogd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_48p26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_anp34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_jdjat")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_j420s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_kcq4v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_qavcc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_bd26m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_lufic")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_nxclr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_onxu2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_gci7n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_tcwf7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_20bc7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_jfgxe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_yg0n1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_qjt2w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_2lfai")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_j3o0i")
+}],
+"loop": true,
+"name": &"spike",
+"speed": 15.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_hggc2"]
+font_color = Color(1, 0, 0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7l6ig"]
+shader = ExtResource("66_hggc2")
+shader_parameter/color = Color(0, 0, 0, 1)
+shader_parameter/multiplier = 0.2
+shader_parameter/softness = 0.5
+
 [node name="Player" type="CharacterBody3D" unique_id=424750690]
 script = ExtResource("1_oul6g")
 
@@ -158,13 +299,13 @@ fov = 120.0
 [node name="Elgun" parent="Head/cam" unique_id=157093256 instance=ExtResource("2_rkbax")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.49842918, -0.22461808, -1.4371347)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Head" unique_id=700672390]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Head/cam" unique_id=700672390]
 transform = Transform3D(0.18376726, 0, 0, 0, -0.13621175, 0.12836593, 0, -0.5013771, -0.034873843, 0.5539957, -0.4534124, -0.3433181)
 mesh = SubResource("BoxMesh_rkbax")
 
-[node name="RayCast3D" type="RayCast3D" parent="Head" unique_id=338502911]
+[node name="RayCast3D" type="RayCast3D" parent="Head/cam" unique_id=338502911]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.062119484, 0)
-target_position = Vector3(0, 0, -50)
+target_position = Vector3(0, 0, -300)
 
 [node name="Reticle" type="TextureRect" parent="." unique_id=2016731572]
 anchors_preset = 8
@@ -182,8 +323,47 @@ texture = ExtResource("3_g1dw6")
 
 [node name="Animations" type="Node3D" parent="." unique_id=195761762]
 
-[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="Animations" unique_id=929943927]
+[node name="explotano" type="AnimatedSprite3D" parent="Animations" unique_id=929943927]
 billboard = 1
 sprite_frames = SubResource("SpriteFrames_s3g0c")
 animation = &"explotano"
-frame_progress = 0.4832607
+frame_progress = 0.64420825
+
+[node name="explotanosfx" type="AudioStreamPlayer3D" parent="Animations" unique_id=1461192597]
+stream = ExtResource("34_jd2rm")
+max_distance = 100.0
+max_polyphony = 15
+
+[node name="kaboom" type="AnimatedSprite3D" parent="Animations" unique_id=1596811579]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+billboard = 1
+sprite_frames = SubResource("SpriteFrames_35wys")
+animation = &"spike"
+
+[node name="kaboom_sfx" type="AudioStreamPlayer3D" parent="Animations" unique_id=2079812562]
+stream = ExtResource("65_pjwc4")
+max_distance = 20.0
+max_polyphony = 15
+
+[node name="SpeedLabel" type="Label" parent="." unique_id=1488978087]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="SpikeLabel" type="Label" parent="." unique_id=1417481116]
+offset_top = 60.0
+offset_right = 84.0
+offset_bottom = 109.0
+label_settings = SubResource("LabelSettings_hggc2")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2041304364]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1837539727]
+visible = false
+material = SubResource("ShaderMaterial_7l6ig")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("67_b2j0d")

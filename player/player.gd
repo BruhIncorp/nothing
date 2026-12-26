@@ -5,7 +5,7 @@ extends CharacterBody3D
 
 var lerp_speed := 10.0
 
-const SPEED = 16.5
+const SPEED = 18.5
 const JUMP_VELOCITY = 5.0
 const GRAVITY = 18.5
 const mouse_sensitivity = 0.4
@@ -23,21 +23,55 @@ const mouse_sensitivity = 0.4
 
 @export var knockback_damping := 7.5
 @export var explosion_anim_name: StringName = &"explotano"
+@export var explosion_sound_delay := 0.08
 
-@onready var explosion_sprite: AnimatedSprite3D = $Animations/AnimatedSprite3D
-@onready var shot_ray = $Head/RayCast3D
+@export var spike_threshold := 40.0
+@export var spike_anim_name: StringName = &"spike"
+@export var spike_scale_multiplier := 1.0
+@export var spike_sound_delay := 0.0
+@export var spike_flash_alpha := 0.45
+@export var spike_flash_duration := 0.25
 
+@onready var explotano_sprite: AnimatedSprite3D = $Animations/explotano
+@onready var kaboom: AnimatedSprite3D = $Animations/kaboom
+@onready var explosion_sound_player: AudioStreamPlayer3D = $Animations/explotanosfx
+@onready var kaboom_sound_player: AudioStreamPlayer3D = $Animations/kaboom_sfx
+@onready var spike_flash: ColorRect = $CanvasLayer/ColorRect
+@onready var shot_ray = $Head/cam/RayCast3D
+
+@onready var velocity_label: Label = $SpeedLabel
+@onready var spike_label: Label = $SpikeLabel
 var knockback_velocity := Vector3.ZERO
 var _default_snap := 0.5
 var _snap_lock_timer := 0.0
 var _shoot_timer := 0.0
+var _is_spiking := false
+var _spike_count := 0
+var _current_spike_peak := 0.0
+var _spike_flash_tween: Tween
+
+var best_spike := 0.0
 
 func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	_default_snap = floor_snap_length
-	if explosion_sprite:
-		explosion_sprite.top_level = true
-		explosion_sprite.hide()
+	if explotano_sprite:
+		explotano_sprite.top_level = true
+		explotano_sprite.hide()
+	if kaboom:
+		kaboom.top_level = true
+		kaboom.hide()
+	if explosion_sound_player:
+		explosion_sound_player.top_level = true
+	if kaboom_sound_player:
+		kaboom_sound_player.top_level = true
+	if spike_flash:
+		spike_flash.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		var c := spike_flash.color
+		c.a = 0.0
+		spike_flash.color = c
+		spike_flash.hide()
+	_update_spike_label()
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:
@@ -84,7 +118,36 @@ func _physics_process(delta) -> void:
 	velocity.z = blended_horiz.z + knockback_velocity.z
 
 	move_and_slide()
+	var rv := get_real_velocity()
+	var speed := rv.length()
+	if velocity_label:
+		velocity_label.text = "%.2f m/s\n(%.1f, %.1f, %.1f)" % [speed, rv.x, rv.y, rv.z]
+
+	if speed >= spike_threshold:
+		if not _is_spiking:
+			_is_spiking = true
+			_spike_count += 1
+			_current_spike_peak = speed
+			spawn_spike()
+		else:
+			_current_spike_peak = maxf(_current_spike_peak, speed)
+
+		if _current_spike_peak > best_spike:
+			best_spike = _current_spike_peak
+
+		_update_spike_label()
+	else:
+		_is_spiking = false
+		_current_spike_peak = 0.0
+
 	_push_rigid_bodies()
+
+func _update_spike_label() -> void:
+	if spike_label:
+		if _is_spiking:
+			spike_label.text = "Spikes: %d         Best: %.2f m/s         Record: %.2f m/s\n" % [_spike_count, best_spike, _current_spike_peak]
+		else:
+			spike_label.text = "Spikes: %d         Record: %.2f m/s\n" % [_spike_count, best_spike]
 
 func apply_knockback(impulse: Vector3) -> void:
 	knockback_velocity += Vector3(impulse.x, 0.0, impulse.z)
@@ -117,35 +180,34 @@ func push_raycast_hit() -> void:
 	spawn_explosion(hitpos, hit_normal)
 	apply_aoe_impulse(hitpos, aoe_radius, aoe_impulse)
 
-func spawn_explosion(pos: Vector3, normal: Vector3) -> void:
-	if explosion_sprite == null or explosion_sprite.sprite_frames == null:
+func _spawn_fx_from_node(source: AnimatedSprite3D, anim_name: StringName, pos: Vector3, scale_mult: float = 1.0) -> void:
+	if source == null or source.sprite_frames == null:
+		push_warning("Missing AnimatedSprite3D or sprite_frames")
 		return
 
-	var anim_name := explosion_anim_name
-	if not explosion_sprite.sprite_frames.has_animation(anim_name):
-		var names := explosion_sprite.sprite_frames.get_animation_names()
+	var source_frames := source.sprite_frames
+	var resolved_anim := anim_name
+	if not source_frames.has_animation(resolved_anim):
+		var names := source_frames.get_animation_names()
 		if names.is_empty():
 			return
-		anim_name = names[0]
-
-	var frames := explosion_sprite.sprite_frames.duplicate() as SpriteFrames
-	frames.set_animation_loop(anim_name, false)
+		resolved_anim = names[0]
 
 	var fx := AnimatedSprite3D.new()
-	fx.sprite_frames = frames
-	fx.animation = anim_name
-	fx.billboard = explosion_sprite.billboard
-	fx.no_depth_test = explosion_sprite.no_depth_test
-	fx.modulate = explosion_sprite.modulate
-	fx.pixel_size = explosion_sprite.pixel_size
-	fx.scale = explosion_sprite.scale
+	fx.sprite_frames = source_frames
+	fx.billboard = source.billboard
+	fx.no_depth_test = source.no_depth_test
+	fx.modulate = source.modulate
+	fx.pixel_size = source.pixel_size
+	fx.scale = source.scale * scale_mult
 	fx.top_level = true
 	fx.visible = true
 
 	get_tree().current_scene.add_child(fx)
-	fx.global_position = pos + normal * 0.25
+	fx.global_position = pos
+	fx.animation = resolved_anim
 	fx.frame = 0
-	fx.play()
+	fx.play(resolved_anim)
 
 	var fx_id := fx.get_instance_id()
 	var cleanup := func(_id: int) -> void:
@@ -153,12 +215,62 @@ func spawn_explosion(pos: Vector3, normal: Vector3) -> void:
 		if is_instance_valid(node):
 			node.queue_free()
 
-	var frame_count := frames.get_frame_count(anim_name)
-	var fps := maxf(frames.get_animation_speed(anim_name), 1.0)
-	var fallback_time := (float(frame_count) / fps) + 0.25
+	var frame_count := source_frames.get_frame_count(resolved_anim)
+	var fps := maxf(source_frames.get_animation_speed(resolved_anim), 1.0)
+	var fallback_time := (float(frame_count) / fps) + 0.35
 
 	fx.animation_finished.connect(cleanup.bind(fx_id), CONNECT_ONE_SHOT)
 	get_tree().create_timer(fallback_time).timeout.connect(cleanup.bind(fx_id), CONNECT_ONE_SHOT)
+
+func spawn_explosion(pos: Vector3, normal: Vector3) -> void:
+	var spawn_pos := pos + normal * 0.25
+	_spawn_fx_from_node(explotano_sprite, explosion_anim_name, spawn_pos, 1.0)
+	_play_sound_from_node(explosion_sound_player, spawn_pos, explosion_sound_delay)
+
+func spawn_spike() -> void:
+	_spawn_fx_from_node(kaboom, spike_anim_name, global_position, spike_scale_multiplier)
+	_play_sound_from_node(kaboom_sound_player, global_position, spike_sound_delay)
+	_flash_spike_overlay()
+
+func _flash_spike_overlay() -> void:
+	if spike_flash == null:
+		return
+	if _spike_flash_tween and _spike_flash_tween.is_valid():
+		_spike_flash_tween.kill()
+
+	var base := spike_flash.color
+	spike_flash.color = Color(base.r, base.g, base.b, spike_flash_alpha)
+	spike_flash.show()
+
+	_spike_flash_tween = create_tween()
+	_spike_flash_tween.tween_property(spike_flash, "color:a", 0.0, spike_flash_duration)
+	_spike_flash_tween.finished.connect(func() -> void:
+		if is_instance_valid(spike_flash):
+			spike_flash.hide()
+	, CONNECT_ONE_SHOT)
+
+func _play_sound_from_node(source: AudioStreamPlayer3D, pos: Vector3, delay: float) -> void:
+	if source == null or source.stream == null:
+		return
+
+	var play_now := func() -> void:
+		var sfx := source.duplicate() as AudioStreamPlayer3D
+		sfx.top_level = true
+		get_tree().current_scene.add_child(sfx)
+		sfx.global_position = pos
+		sfx.play()
+
+		var sfx_id := sfx.get_instance_id()
+		var free_sfx := func(_id: int) -> void:
+			var node := instance_from_id(_id)
+			if is_instance_valid(node):
+				node.queue_free()
+		sfx.finished.connect(free_sfx.bind(sfx_id), CONNECT_ONE_SHOT)
+
+	if delay > 0.0:
+		get_tree().create_timer(delay).timeout.connect(play_now, CONNECT_ONE_SHOT)
+	else:
+		play_now.call()
 
 func apply_aoe_impulse(center: Vector3, radius: float, max_impulse: float) -> void:
 	var space := get_world_3d().direct_space_state
