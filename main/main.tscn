@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://b4wdj8xp4kphu"]
+
+[ext_resource type="Texture2D" uid="uid://snhaftncayff" path="res://assets/2d grid/templategrid_albedo.png" id="1_53q0u"]
+[ext_resource type="PackedScene" uid="uid://btqmptcy0thn3" path="res://player/player.tscn" id="2_pjrb6"]
+[ext_resource type="PackedScene" uid="uid://blxjpkjigfoki" path="res://boxes/box.tscn" id="3_xwkvk"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_4hihk"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_53q0u"]
+sky_material = SubResource("ProceduralSkyMaterial_4hihk")
+
+[sub_resource type="Environment" id="Environment_pjrb6"]
+background_mode = 2
+sky = SubResource("Sky_53q0u")
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xwkvk"]
+albedo_color = Color(0.46618116, 0.46618068, 0.4661808, 1)
+albedo_texture = ExtResource("1_53q0u")
+uv1_scale = Vector3(-0.01, -0.01, -0.01)
+uv1_triplanar = true
+
+[node name="Main" type="Node3D" unique_id=717977293]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1913311569]
+environment = SubResource("Environment_pjrb6")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=260696195]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1640972697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1243477, -0.25, 22.892029)
+use_collision = true
+size = Vector3(81.52961, 0.5, 129.91)
+material = SubResource("StandardMaterial3D_xwkvk")
+
+[node name="Player" parent="." unique_id=424750690 instance=ExtResource("2_pjrb6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.423394, 0, -0.7236465)
+
+[node name="Boxes" type="Node3D" parent="." unique_id=1669497996]
+
+[node name="Box" parent="Boxes" unique_id=1011280746 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 6.0272093)
+
+[node name="Box2" parent="Boxes" unique_id=1946343649 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 7.3548126)
+
+[node name="Box3" parent="Boxes" unique_id=929668881 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 8.678871)
+
+[node name="Box4" parent="Boxes" unique_id=1792482772 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 10.016418)
+
+[node name="Box5" parent="Boxes" unique_id=1378164962 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 0.8293353, 11.309731)
+
+[node name="Box6" parent="Boxes" unique_id=1175988093 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 6.0272093)
+
+[node name="Box7" parent="Boxes" unique_id=1824198786 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 7.3548126)
+
+[node name="Box8" parent="Boxes" unique_id=2126798151 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 8.678871)
+
+[node name="Box9" parent="Boxes" unique_id=1003734394 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 10.016418)
+
+[node name="Box10" parent="Boxes" unique_id=408958175 instance=ExtResource("3_xwkvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6650038, 2.187541, 11.309731)

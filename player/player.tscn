@@ -1,0 +1,189 @@
+[gd_scene format=3 uid="uid://btqmptcy0thn3"]
+
+[ext_resource type="Script" uid="uid://bpa74rgqdll2u" path="res://player/player.gd" id="1_oul6g"]
+[ext_resource type="PackedScene" uid="uid://bdk4mnm4ofn6x" path="res://guns/el/elgun_S.tscn" id="2_rkbax"]
+[ext_resource type="Texture2D" uid="uid://deh145xaoqlki" path="res://assets/reticle/reticle.png" id="3_g1dw6"]
+[ext_resource type="Texture2D" uid="uid://bl7rs34b7pqoh" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_000.png" id="4_5ejfk"]
+[ext_resource type="Texture2D" uid="uid://dji2mcjuf0xof" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_001.png" id="5_jd2rm"]
+[ext_resource type="Texture2D" uid="uid://1d6o6nfkee07" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_002.png" id="6_q28gw"]
+[ext_resource type="Texture2D" uid="uid://b1h8hrrqyhsan" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_003.png" id="7_ge24q"]
+[ext_resource type="Texture2D" uid="uid://bf3yyelvvvk2j" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_004.png" id="8_pnw6m"]
+[ext_resource type="Texture2D" uid="uid://c0li1gb001wcs" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_005.png" id="9_1so5t"]
+[ext_resource type="Texture2D" uid="uid://7mixrea37jsh" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_006.png" id="10_55jnj"]
+[ext_resource type="Texture2D" uid="uid://16br3hly8gwa" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_007.png" id="11_dx5ib"]
+[ext_resource type="Texture2D" uid="uid://2cp8k5unlqjf" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_008.png" id="12_a2xo5"]
+[ext_resource type="Texture2D" uid="uid://c6jn2g7cb0vml" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_009.png" id="13_art4l"]
+[ext_resource type="Texture2D" uid="uid://cqg6f30noy5s0" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_010.png" id="14_fjxoa"]
+[ext_resource type="Texture2D" uid="uid://5ka8bhr1shea" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_011.png" id="15_gswnw"]
+[ext_resource type="Texture2D" uid="uid://dirgbwp0pi7ru" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_012.png" id="16_xcnuv"]
+[ext_resource type="Texture2D" uid="uid://b67lomxo3y5pk" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_013.png" id="17_j55il"]
+[ext_resource type="Texture2D" uid="uid://dyp3268fa22yq" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_014.png" id="18_hjies"]
+[ext_resource type="Texture2D" uid="uid://c03ao723vdht3" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_015.png" id="19_mmwog"]
+[ext_resource type="Texture2D" uid="uid://bf3goba6f02xd" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_016.png" id="20_8pxes"]
+[ext_resource type="Texture2D" uid="uid://bhw7hj17gls6m" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_017.png" id="21_fmu53"]
+[ext_resource type="Texture2D" uid="uid://bsajkhh0kcmpu" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_018.png" id="22_w7j2h"]
+[ext_resource type="Texture2D" uid="uid://b1xwwbafi0tqj" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_019.png" id="23_n0b8q"]
+[ext_resource type="Texture2D" uid="uid://bnab6euqjf4iy" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_020.png" id="24_jfgyi"]
+[ext_resource type="Texture2D" uid="uid://ce48irafjt44o" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_021.png" id="25_237xx"]
+[ext_resource type="Texture2D" uid="uid://bryfdk0hmwmwo" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_022.png" id="26_wpyo2"]
+[ext_resource type="Texture2D" uid="uid://dsybw5evymjsu" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_023.png" id="27_7crtr"]
+[ext_resource type="Texture2D" uid="uid://cwtp45w0rsfq8" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_024.png" id="28_vgvch"]
+[ext_resource type="Texture2D" uid="uid://c10bkwu3gqcdm" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_025.png" id="29_a1u5o"]
+[ext_resource type="Texture2D" uid="uid://br1liklhmvo06" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_026.png" id="30_3dxkp"]
+[ext_resource type="Texture2D" uid="uid://cwdv3byyw5qri" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_027.png" id="31_6wior"]
+[ext_resource type="Texture2D" uid="uid://dqtiu6oe3nu8e" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_028.png" id="32_p5tca"]
+[ext_resource type="Texture2D" uid="uid://mrs3vgr7mqst" path="res://assets/vfx/VFX Free Pack/Effect_Explosion/30fps/Frames/Effect_Explosion_1/Effect_Explosion_1_029.png" id="33_jbx34"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_kqu6x"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_oul6g"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_rkbax"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s3g0c"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_5ejfk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_jd2rm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_q28gw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ge24q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_pnw6m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_1so5t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_55jnj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_dx5ib")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_a2xo5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_art4l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_fjxoa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_gswnw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_xcnuv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_j55il")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_hjies")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_mmwog")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_8pxes")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_fmu53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_w7j2h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_n0b8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_jfgyi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_237xx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_wpyo2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_7crtr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_vgvch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_a1u5o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_3dxkp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_6wior")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_p5tca")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_jbx34")
+}],
+"loop": true,
+"name": &"explotano",
+"speed": 15.0
+}]
+
+[node name="Player" type="CharacterBody3D" unique_id=424750690]
+script = ExtResource("1_oul6g")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1939810306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("CapsuleMesh_kqu6x")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1129153156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_oul6g")
+
+[node name="Head" type="Node3D" parent="." unique_id=27819586]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3919345, 0)
+
+[node name="cam" type="Camera3D" parent="Head" unique_id=1776933352]
+fov = 120.0
+
+[node name="Elgun" parent="Head/cam" unique_id=157093256 instance=ExtResource("2_rkbax")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.49842918, -0.22461808, -1.4371347)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Head" unique_id=700672390]
+transform = Transform3D(0.18376726, 0, 0, 0, -0.13621175, 0.12836593, 0, -0.5013771, -0.034873843, 0.5539957, -0.4534124, -0.3433181)
+mesh = SubResource("BoxMesh_rkbax")
+
+[node name="RayCast3D" type="RayCast3D" parent="Head" unique_id=338502911]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.062119484, 0)
+target_position = Vector3(0, 0, -50)
+
+[node name="Reticle" type="TextureRect" parent="." unique_id=2016731572]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_g1dw6")
+
+[node name="Animations" type="Node3D" parent="." unique_id=195761762]
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="Animations" unique_id=929943927]
+billboard = 1
+sprite_frames = SubResource("SpriteFrames_s3g0c")
+animation = &"explotano"
+frame_progress = 0.4832607

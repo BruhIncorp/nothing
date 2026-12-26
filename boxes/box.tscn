@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://blxjpkjigfoki"]
+
+[ext_resource type="Script" uid="uid://dk2xppof28861" path="res://boxes/box.gd" id="1_fxhmg"]
+[ext_resource type="Texture2D" uid="uid://snhaftncayff" path="res://assets/2d grid/templategrid_albedo.png" id="1_w6ptk"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_jpn4v"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fxhmg"]
+albedo_color = Color(0.84313726, 0.3137255, 0.2784314, 1)
+albedo_texture = ExtResource("1_w6ptk")
+uv1_scale = Vector3(0.505, 0.505, 0.505)
+uv1_triplanar = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w6ptk"]
+
+[node name="Box" type="RigidBody3D" unique_id=1011280746]
+mass = 2.0
+continuous_cd = true
+script = ExtResource("1_fxhmg")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1082289556]
+transform = Transform3D(1.395, 0, 0, 0, 1.395, 0, 0, 0, 1.395, 0, 0, 0)
+mesh = SubResource("BoxMesh_jpn4v")
+surface_material_override/0 = SubResource("StandardMaterial3D_fxhmg")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=58615375]
+transform = Transform3D(1.395, 0, 0, 0, 1.395, 0, 0, 0, 1.395, 0, 0, 0)
+shape = SubResource("BoxShape3D_w6ptk")

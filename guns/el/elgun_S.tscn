@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bdk4mnm4ofn6x"]
+
+[ext_resource type="PackedScene" uid="uid://biuogp4cq1jqm" path="res://guns/el/elgun.tscn" id="1_3gg37"]
+
+[node name="Elgun" type="Node3D" unique_id=157093256]
+
+[node name="Elgun" parent="." unique_id=635697246 instance=ExtResource("1_3gg37")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)

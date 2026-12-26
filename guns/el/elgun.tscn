@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://biuogp4cq1jqm"]
+
+[ext_resource type="PackedScene" uid="uid://dnlwkgpko5a5s" path="res://assets/gun/Elgun/elgun.fbx" id="1_e3kl0"]
+[ext_resource type="Texture2D" uid="uid://snhaftncayff" path="res://assets/2d grid/templategrid_albedo.png" id="2_62mrr"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_13lew"]
+albedo_color = Color(0.4351923, 0.43519226, 0.43519226, 1)
+albedo_texture = ExtResource("2_62mrr")
+uv1_triplanar = true
+
+[node name="Elgun" unique_id=635697246 instance=ExtResource("1_e3kl0")]
+
+[node name="Cube4_copy7" parent="." index="0" unique_id=40840679]
+surface_material_override/0 = SubResource("StandardMaterial3D_13lew")
+
+[node name="Cube4_copy6" parent="." index="1" unique_id=1593919238]
+surface_material_override/0 = SubResource("StandardMaterial3D_13lew")
+
+[node name="Cube4" parent="." index="2" unique_id=1091729823]
+surface_material_override/0 = SubResource("StandardMaterial3D_13lew")
+
+[node name="Cylinder3" parent="." index="3" unique_id=1787159360]
+surface_material_override/0 = SubResource("StandardMaterial3D_13lew")
+
+[node name="Cube2" parent="." index="4" unique_id=511724711]
+surface_material_override/0 = SubResource("StandardMaterial3D_13lew")
+
+[node name="Cube1" parent="." index="5" unique_id=1594371268]
+surface_material_override/0 = SubResource("StandardMaterial3D_13lew")
